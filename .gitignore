@@ -1,0 +1,14 @@
+# The cookbook PDF is copyrighted and must not be published
+resources/
+*.pdf
+
+# Private working notes
+CLAUDE.md.txt
+.gitignore.txt
+
+# Files Python and the examples create
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+received.txt
