@@ -1,0 +1,3 @@
+# Only rpdb and pytest are needed; pdb and unittest come with Python
+rpdb
+pytest
