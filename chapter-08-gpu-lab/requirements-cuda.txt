@@ -1,0 +1,3 @@
+# Only for computers with an NVIDIA GPU and the CUDA Toolkit
+numpy
+pycuda
