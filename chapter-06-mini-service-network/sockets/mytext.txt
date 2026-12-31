@@ -1,0 +1,2 @@
+Hello from the file server!
+This text travels over a TCP socket from file_server.py to file_client.py.
